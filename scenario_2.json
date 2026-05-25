@@ -1,0 +1,39 @@
+{
+  "warehouses": [
+    {
+      "id": "W1",
+      "x": 10.0,
+      "y": 10.0
+    }
+  ],
+  "agents": [
+    {
+      "id": "A1",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "A2",
+      "x": 100.0,
+      "y": 100.0
+    }
+  ],
+  "packages": [
+    {
+      "id": "P1",
+      "warehouse_id": "W1",
+      "destination": {
+        "x": 12.0,
+        "y": 10.0
+      }
+    },
+    {
+      "id": "P2",
+      "warehouse_id": "W1",
+      "destination": {
+        "x": 15.0,
+        "y": 12.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# ==============================================================================
+# FastBox Delivery System - Requirements File
+# ==============================================================================
+#
+# This project is built entirely using standard Python libraries to ensure maximum
+# compatibility, zero external installation friction, and production readiness.
+#
+# Core libraries utilized:
+# - json (for parsing inputs and writing reports)
+# - math (for Euclidean distance and float equality checks)
+# - os (for path manipulation and directory management)
+# - glob (for batch processing input files)
+# - sys (for exiting cleanly with error states)
+#
+# Minimum compatible Python Version: 3.6+
+#
+# To execute the simulation, simply run:
+#   python main.py
+#
+# ==============================================================================
